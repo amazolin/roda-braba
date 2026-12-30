@@ -4,7 +4,7 @@ export const CONFIG_PADRAO = {
   arena: { tema: '', maxJogadores: 300, velocidade: 155, volume: 0.4 },
   combate: { hpInicial: 300, danoToque: 1.5, intervaloToque: 0.4, rouboSerra: 0.9, rouboTiro: 0.5, limitePoderSegundos: 180 },
   comentario: { palavra: '', esperaRenascer: 10 }, // palavra vazia = qualquer comentario entra
-  curtidas: { paraEntrar: 5, quantidade: 50, hp: 50, serraSegundos: 5, dano: 6 },
+  curtidas: { paraEntrar: 5, quantidade: 20, hp: 50, serraSegundos: 5, dano: 6 },
   seguir: { hp: 300, escudoSegundos: 5 },
   compartilhar: { hp: 200, velozSegundos: 10, esperaSegundos: 60 },
   // Cada presente cai na maior faixa que ele alcanca. HP = moedas x hpPorMoeda.

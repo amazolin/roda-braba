@@ -58,7 +58,7 @@ function montar() {
 }
 montar();
 
-const TESTES = [['Comentar', { tipo: 'comentario' }], ['50 curtidas', { tipo: 'curtida', quantidade: 50 }], ['Seguir', { tipo: 'seguir' }], ['Compartilhar', { tipo: 'compartilhar' }],
+const TESTES = [['Comentar', { tipo: 'comentario' }], ['20 curtidas', { tipo: 'curtida', quantidade: 20 }], ['Seguir', { tipo: 'seguir' }], ['Compartilhar', { tipo: 'compartilhar' }],
   ...[['Rosa', 1], ['Mãos fazendo coração', 5], ['Rosa grande', 10], ['Perfume', 20], ['Rosquinha', 30], ['Presente grande', 99]].map(([nome, moedas]) => [`${nome} (${moedas})`, { tipo: 'presente', nome, moedas }])];
 $('testes').append(...TESTES.map(([r, d]) => { const b = document.createElement('button'); b.textContent = r; b.onclick = () => chamar('teste', { ...d, novo: $('outros').checked }); return b; }));
 

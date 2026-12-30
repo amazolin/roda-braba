@@ -11,8 +11,8 @@ const novo = () => new Motor(structuredClone(CONFIG_PADRAO));
 const hp = (m, id) => m.jogadores.get(String(id))?.hp;
 
 test('comentario entra com a vida inicial', () => { const m = novo(); m.evento({ tipo: 'comentario', usuario: u(1) }); assert.equal(hp(m, 1), 300); });
-test('50 curtidas valem 50 de vida, mesmo em pedacos', () => {
-  const m = novo(); for (let i = 0; i < 4; i++) m.evento({ tipo: 'curtida', quantidade: 12, usuario: u(1) });
+test('20 curtidas valem 50 de vida, mesmo em pedacos', () => {
+  const m = novo(); for (let i = 0; i < 3; i++) m.evento({ tipo: 'curtida', quantidade: 6, usuario: u(1) });
   assert.equal(hp(m, 1), 300); m.evento({ tipo: 'curtida', quantidade: 2, usuario: u(1) }); assert.equal(hp(m, 1), 350);
 });
 test('presentes seguem a tabela', () => {
